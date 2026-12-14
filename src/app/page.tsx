@@ -30,6 +30,34 @@ const projects = [
     accent: "#ffe600",
     image: "/ordenia-og.png",
     demoUrl: "https://ordenia-six.vercel.app",
+    repoUrl: "https://github.com/desarrojoss/Ordenia",
+  },
+  {
+    title: "Gestor de tareas con evidencias (Flutter)",
+    description:
+      "App multiplataforma (web, Android e iOS) para supervisar equipos con flujos basados en evidencias: el jefe crea tareas, asigna prioridades y aprueba o rechaza el trabajo; el empleado registra su avance y sube fotos de lo terminado. Roles con permisos distintos, visor de imágenes con zoom y almacenamiento de fotos en Cloudinary para mantenerse dentro de los límites gratuitos.",
+    stack: ["Flutter", "Dart", "Firebase Auth", "Cloud Firestore", "Cloudinary", "Provider"],
+    status: "Demo en línea",
+    type: "personal" as const,
+    accent: "#00fff5",
+    demoUrl: "https://task-manager-portfolio-a6877.web.app/",
+    repoUrl: "https://github.com/josttin/task-manager-flutter",
+  },
+  {
+    title: "App móvil de marketplace para pequeños negocios (Flutter)",
+    description:
+      "Parte de un equipo que entregó en 2 meses una app móvil tipo Rappi para pequeños negocios: catálogo por negocio, carrito y pedidos con seguimiento de estado. Corregí errores de autenticación, notificaciones push y mapas.",
+    stack: ["Flutter", "Dart", "Firebase Auth", "Firestore", "FCM", "FlutterMap", "Google Maps"],
+    status: null,
+    type: "profesional" as const,
+  },
+  {
+    title: "Sistema de rastreo de embarcaciones en tiempo real (web y móvil)",
+    description:
+      "Sistema de rastreo en 2 plataformas, construido en 7 meses: web (Node.js, Django, Google Maps API, ECharts) y móvil en Flutter, con mapas de calor, historial de posiciones con línea de tiempo navegable, chat en tiempo real con Firebase y WebSocket, notificaciones push y un asistente virtual con IA para emergencias.",
+    stack: ["Flutter", "FlutterMap", "fl_chart", "Node.js", "Django", "Firebase", "WebSocket", "Google Maps API", "ECharts"],
+    status: null,
+    type: "profesional" as const,
   },
   {
     title: "Portal corporativo de abastecimiento (procurement)",
@@ -42,9 +70,9 @@ const projects = [
   {
     title: "Sistema de automatización documental para cumplimiento normativo",
     description:
-      "Diseño y desarrollo end-to-end (solo) de un sistema que consolida información dispersa en múltiples repositorios documentales de una empresa y genera automáticamente reportes con validez legal para procesos regulatorios del sector de servicios públicos. Desarrollado bajo metodología TDD con ~140 pruebas automatizadas, incluyendo mitigación de vulnerabilidades tipo SSRF.",
-    stack: ["Python", "FastAPI", "Next.js", "React", "TypeScript", "Tailwind CSS"],
-    status: "En expansión activa",
+      "Diseño y desarrollo end-to-end (solo) de un sistema que consolida información dispersa en múltiples repositorios documentales de una empresa y genera automáticamente reportes con validez legal para procesos regulatorios del sector de servicios públicos. Consume las APIs REST de varios archivos documentales y genera los comunicados en PDF y Word con evidencia fotográfica; validado contra 34 órdenes reales y cubierto por 306 pruebas automatizadas.",
+    stack: ["Node.js", "Express", "React", "TypeScript", "REST", "pdfmake", "docx"],
+    status: "En producción",
     type: "profesional" as const,
   },
   {
@@ -76,6 +104,7 @@ const projects = [
 const stackGroups = [
   { label: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Vite"] },
   { label: "Backend", items: ["Node.js", "Express", "Python", "FastAPI"] },
+  { label: "Móvil", items: ["Flutter", "Dart", "Firebase (Auth, Firestore, FCM)"] },
   { label: "Bases de datos", items: ["PostgreSQL (pgvector)", "Azure SQL", "MySQL"] },
   { label: "IA / LLM", items: ["Azure OpenAI", "Google Gemini", "RAG", "Embeddings vectoriales"] },
   { label: "Cloud / DevOps", items: ["Azure", "GCP", "Docker", "GitHub Actions", "Bicep"] },
@@ -85,6 +114,7 @@ const marqueeItems = [
   "React",
   "Next.js",
   "TypeScript",
+  "Flutter",
   "Node.js",
   "Python",
   "FastAPI",
@@ -98,7 +128,7 @@ const marqueeItems = [
 
 const links = [
   { label: "GitHub", href: "https://github.com/desarrojoss", Icon: IconGithub },
-  { label: "LinkedIn", href: "https://linkedin.com/in/josttin-perez", Icon: IconLinkedin },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/josttin-perez-b587051a4", Icon: IconLinkedin },
   { label: "Instagram", href: "https://instagram.com/desarrojoss", Icon: IconInstagram },
   { label: "TikTok", href: "https://tiktok.com/@desarrojoss", Icon: IconTiktok },
 ];
@@ -237,11 +267,12 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="max-w-2xl leading-relaxed text-slate-300">
-              Ingeniero de Sistemas Jr., actualmente en la célula de IA de Ayesa, trabajando en
-              automatización, soluciones digitales y ciberseguridad de aplicaciones. Experiencia previa en
-              desarrollo full-stack (sistema de gestión hospitalaria, sitio corporativo, sistema de rastreo
-              en tiempo real con IA). Construyendo DesarroJoss como proyecto personal para eventualmente
-              operar como freelance o fundar su propia casa de desarrollo de software.
+              Desarrollador full stack (web, móvil y backend), actualmente en la célula de IA de Ayesa,
+              donde llevo sistemas a producción de punta a punta: arquitectura, backend, frontend e
+              infraestructura en la nube. Antes construí apps en Flutter, un sistema de gestión
+              hospitalaria, sitios corporativos y un sistema de rastreo en tiempo real. Uso IA aplicada
+              cuando el producto la necesita. Construyo DesarroJoss como proyecto personal y estoy abierto
+              a roles full stack, backend y móvil.
             </p>
           </Reveal>
 
